@@ -1,0 +1,70 @@
+tree src /f
+
+
+PS C:\Users\ahmed\Desktop\New folder\node-express-boilerplate> tree src /f
+Folder PATH listing
+Volume serial number is EAFD-8F5E
+C:\USERS\AHMED\DESKTOP\NEW FOLDER\NODE-EXPRESS-BOILERPLATE\SRC
+│   app.js
+│   index.js
+│   
+├───config
+│       config.js
+│       logger.js
+│       morgan.js
+│       passport.js
+│       roles.js
+│       tokens.js
+│
+├───controllers
+│       auth.controller.js
+│       index.js
+│       user.controller.js
+│
+├───docs
+│       components.yml
+│       swaggerDef.js
+│
+├───middlewares
+│       auth.js
+│       error.js
+│       rateLimiter.js
+│       validate.js
+│
+├───models
+│   │   index.js
+│   │   token.model.js
+│   │   user.model.js
+│   │
+│   └───plugins
+│           index.js
+│           paginate.plugin.js
+│           toJSON.plugin.js
+│
+├───routes
+│   └───v1
+│           auth.route.js
+│           docs.route.js
+│           index.js
+│           user.route.js
+│
+├───services
+│       auth.service.js
+│       email.service.js
+│       index.js
+│       token.service.js
+│       user.service.js
+│
+├───utils
+│       ApiError.js
+│       catchAsync.js
+│       pick.js
+│
+└───validations
+        auth.validation.js
+        custom.validation.js
+        index.js
+        user.validation.js
+
+
+___________________________________________________________________________
